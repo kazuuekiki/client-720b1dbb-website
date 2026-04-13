@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ミライース | 税理士事務所</title>
+<meta name="description" content="ミライースの公式ホームページ。税理士事務所">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ミライース">
+<meta property="og:description" content="ミライースの公式ホームページ。税理士事務所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#166534">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='18' width='100' height='100' fill='#166534'/><text x='50' y='68' font-size='45' font-weight='bold' text-anchor='middle' fill='white'>ミ</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container header__inner">
+    <a href="#" class="header__logo">ミライース</a>
+    <nav class="header__nav" id="nav">
+      <a href="#about">事務所について</a>
+      <a href="#info">事務所情報</a>
+      <a href="#contact">無料相談はこちら</a>
+    </nav>
+    <button class="header__menu" id="menuBtn" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<section class="hero" style="background:linear-gradient(135deg, #166534 0%, #C9A96E 100%)">
+  <div class="container hero__inner">
+    <p class="hero__badge">税理士事務所</p>
+    <h1 class="hero__title">ミライース</h1>
+    <p class="hero__sub"></p>
+    <p class="hero__target">税務を任せたい中小企業または個人のための税理士事務所</p>
+    <a href="#contact" class="btn btn--primary">無料相談はこちら</a>
+  </div>
+</section>
+
+
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title">事務所について</h2>
+    <div class="about-grid ">
+      
+      <div class="about-content">
+        <div class="strengths">
+        <div class="strength-item">
+          <span class="strength-num">01</span>
+          <p class="strength-text">三十年以上の実績</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="info" class="section section--alt">
+  <div class="container">
+    <h2 class="section-title">事務所情報</h2>
+    <div class="info-grid">
+      <div class="info-row"><span>定休日</span><p>・定休日適当に決めて</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section--cta">
+  <div class="container">
+    <h2 class="section-title">無料相談はこちら</h2>
+    <p class="contact-sub">まずはお気軽にご相談ください。初回相談は無料です。</p>
+    <form class="contact-form" action="#" method="post">
+      <label>お名前<input type="text" name="name" required></label>
+      <label>メールアドレス<input type="email" name="email" required></label>
+      <label>電話番号<input type="tel" name="tel"></label>
+      <label>ご相談内容<textarea name="message" rows="4" placeholder="お気軽にご記入ください"></textarea></label>
+      <button type="submit" class="btn btn--primary btn--full">送信する</button>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p class="footer__name">ミライース</p>
+    <p class="footer__copy">&copy; 2026 ミライース. All rights reserved.</p>
+    <p class="footer__powered">Powered by <a href="https://sitecraft.jp/" target="_blank" rel="noopener">SiteCraft</a></p>
+  </div>
+</footer>
+
+<script>
+const btn=document.getElementById('menuBtn'),nav=document.getElementById('nav');
+btn.addEventListener('click',()=>{nav.classList.toggle('open');btn.classList.toggle('active')});
+document.querySelectorAll('.header__nav a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.classList.remove('active')}));
+</script>
+</body>
+</html>
